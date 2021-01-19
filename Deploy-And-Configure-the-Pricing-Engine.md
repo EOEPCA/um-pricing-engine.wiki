@@ -10,7 +10,7 @@ The Pricing Engine gets all its configuration (if the env variables are not used
 The parameters that are accepted, and their meaning, are as follows:
 
 - **auth_server_url**: complete url (with "https") of the Authorization server.
-- **prefix**: "/path"-formatted string to indicate where the reverse proxy should listen. The proxy will catch any request that starts with that path. Default is "/pdp"
+- **prefix**: "/path"-formatted string to indicate where the reverse proxy should listen. The proxy will catch any request that starts with that path. Default is "/pricing"
 - **host**: Host for the proxy to listen on. For example, "0.0.0.0" will listen on all interfaces
 - **port**: Port for the proxy to listen on. By default, **to be determinated**. Keep in mind you will have to edit the docker file and/or kubernetes yaml file in order for all the prot forwarding to work.
 - **check_ssl_certs**: Toggle on/off (bool) to check certificates in all requests. This should be forced to True in a production environment
